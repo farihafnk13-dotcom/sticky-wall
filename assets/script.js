@@ -24,7 +24,6 @@ let currentFilter = "all";
 const colors = ["yellow", "blue", "pink", "orange"];
 
 
-// GET - API থেকে Todo আনা
 
 async function getTodos() {
     message.textContent = "Loading...";
@@ -50,7 +49,7 @@ async function getTodos() {
 }
 
 
-// Todo screen এ দেখানো
+
 
 function showTodos() {
 
@@ -134,7 +133,6 @@ function showTodos() {
 }
 
 
-// POST - নতুন Todo যোগ করা
 
 async function addTodo(event) {
 
@@ -182,7 +180,7 @@ async function addTodo(event) {
 }
 
 
-// PUT - Todo status পরিবর্তন করা
+
 
 async function updateTodo(todo) {
 
@@ -217,7 +215,7 @@ async function updateTodo(todo) {
 }
 
 
-// DELETE - Todo মুছে ফেলা
+
 
 async function deleteTodo(todo) {
 
@@ -249,24 +247,23 @@ async function deleteTodo(todo) {
 }
 
 
-// Form submit
+
 
 addForm.addEventListener("submit", addTodo);
 
 
-// Plus button
+
 
 plusBtn.addEventListener("click", function() {
     todoInput.focus();
 });
 
 
-// Search
+
 
 search.addEventListener("input", showTodos);
 
 
-// All button
 
 allBtn.addEventListener("click", function() {
     currentFilter = "all";
@@ -274,7 +271,7 @@ allBtn.addEventListener("click", function() {
 });
 
 
-// Pending button
+
 
 pendingBtn.addEventListener("click", function() {
     currentFilter = "pending";
@@ -282,7 +279,7 @@ pendingBtn.addEventListener("click", function() {
 });
 
 
-// Completed button
+
 
 completedBtn.addEventListener("click", function() {
     currentFilter = "completed";
@@ -290,6 +287,6 @@ completedBtn.addEventListener("click", function() {
 });
 
 
-// প্রথমবার API থেকে data আনা
+
 
 getTodos();

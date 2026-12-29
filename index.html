@@ -1,129 +1,110 @@
-<!DOCTYPE >
+<!DOCTYPE html>
 <html>
-    <head>
-        <title>Sticky Wall</title>
-        <link rel="stylesheet"href="assets/style.css">
-    </head>
-    <body>
-        <div class="container">
-            <aside class="sidebar">
+<head>
+    <title>Sticky Wall</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
 
-                <h3>Menu</h3>
-                <input type="text"
-                id="search"
-                placeholder="Search">
+<body>
 
-                <h5>TASKS</h5>
-                <button class="active" id="allBtn">
-        Sticky Wall
-        <span id="allCount">0</span>
-    </button>
+    <div class="container">
 
-    <button id="pendingBtn">
-        Pending
-        <span id="pendingCount">0</span>
-    </button>
+        <aside class="sidebar">
 
-    <button id="completedBtn">
-        Completed
-        <span id="completedCount">0</span>
-    </button>
+            <h3>Menu</h3>
 
-    <h5>LISTS</h5>
+            <input type="text" id="search"
+            placeholder="Search">
 
-    <p>Personal</p>
-    <p>Work</p>
-    <p>List 1</p>
-    <p>+ Add New List</p>
+            <h5>Tasks</h5>
 
-    <h5>TAGS</h5>
+            <button class="active" id="allBtn">
+                Sticky Wall
+                <span id="allCount">0</span>
+            </button>
 
-    
-    <button id="Tag1Btn">
-        Tag 1
-        <span id="Tag1Count"></span>
-    </button>
-     <button id="Tag1Btn">
-        Tag 2
-        <span id="Tag2Count"></span>
-    </button>
-   
-    <button id="AddTagBtn">
-        + Add Tag
-        <span id="AddTagCount"></span>
-    </button>
+            <button id="pendingBtn">
+                Pending
+                <span id="pendingCount">0</span>
+            </button>
 
-    <p>Settings</p>
-    <p>Sign out</p> 
+            <button id="completedBtn">
+                Completed
+                <span id="completedCount">0</span>
+            </button>
 
-            </aside>
-            <main class="content">
-               
+            <h5>Lists</h5>
 
-    <h1>Sticky Wall</h1>
+            <p>Personal</p>
+            <p>Work</p>
+            <p>List 1</p>
+            <p>+ Add New List</p>
 
-    <p id="message"></p>
+            <h5>Tags</h5>
 
-    <form id="addForm">
+            <p>Tag 1</p>
+            <p>Tag 2</p>
+            <p>+ Add Tag</p>
 
-        <input type="text"
-               id="todoInput"
-               placeholder="Enter a todo">
+            <p>Settings</p>
+            <p>Sign out</p>
 
-        <button type="submit">Add</button>
+        </aside>
 
-    </form>
+        <main class="content">
 
-    <div class="notes" id="notes">
+            <h1>Sticky Wall</h1>
 
-        <div class="note yellow">
+            <p id="message"></p>
 
-            <h3>Memorize a poem</h3>
+            <form id="addForm">
 
-            <p>User 13</p>
+                <input type="text" id="todoInput"
+                placeholder="Enter a todo">
 
-            <p>Completed</p>
+                <button type="submit">Add</button>
 
-            <div class="note-buttons">
+            </form>
 
-                <button>Undo</button>
+            <div class="notes" id="notes">
 
-                <button>Delete</button>
+                <div class="note yellow">
 
-            </div>
+                    <h3>Memorize a poem</h3>
 
-        </div>
+                    <p>User 13</p>
+                    <p>Completed</p>
 
-        <div class="note blue">
+                    <div class="note-buttons">
+                        <button>Undo</button>
+                        <button>Delete</button>
+                    </div>
 
-            <h3>My first task</h3>
+                </div>
 
-            <p>User 5</p>
+                <div class="note blue">
 
-            <p>Pending</p>
+                    <h3>My first task</h3>
 
-            <div class="note-buttons">
+                    <p>User 5</p>
+                    <p>Pending</p>
 
-                <button>Done</button>
+                    <div class="note-buttons">
+                        <button>Done</button>
+                        <button>Delete</button>
+                    </div>
 
-                <button>Delete</button>
+                </div>
+
+                <button class="plus" id="plusBtn">
+                    +
+                </button>
 
             </div>
 
-        </div>
-
-       
+        </main>
 
     </div>
-     <button class="plus" id="plusBtn">
-            +
-        </button>
-
-
-
-            </main>
-        </div>
-        <script src="assets/script.js"></script>
-    </body>
-
+    <script src="assets/script.js"></script>
+</body>
 </html>
