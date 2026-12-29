@@ -1,0 +1,79 @@
+body {
+    background-color: #c5d0c0;
+    color: #292d30;
+    margin: 0;
+}
+ 
+.container {
+    display: flex;
+    background-color: #f8f8f8;
+    width: 85%;
+    margin: 50px auto;
+    padding: 25px;
+    border-radius: 20px;
+}
+.sidebar {
+    width: 25%;
+    background-color: #f1f1f1;
+    padding: 15px;
+}
+
+.content {
+    width: 75%;
+    padding: 20px;
+}
+.notes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+.note {
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.yellow {
+    background-color: #fdf2b3;
+}
+
+.blue {
+    background-color: #d1eaed;
+}
+
+.pink {
+    background-color: #ffdada;
+}
+
+.orange {
+    background-color: #ffd4a9;
+}
+.active {
+    background-color: #ececec;
+    font-weight: bold;
+}
+
+.plus {
+    background-color: #ececec;
+    border: none;
+    font-size: 40px;
+    cursor: pointer;
+}
+@media screen and (max-width: 600px) {
+
+    .container {
+        display: block;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .content {
+        width: 100%;
+    }
+
+    .notes {
+        grid-template-columns: 1fr;
+    }
+
+}

@@ -1,0 +1,129 @@
+<!DOCTYPE >
+<html>
+    <head>
+        <title>Sticky Wall</title>
+        <link rel="stylesheet"href="assets/style.css">
+    </head>
+    <body>
+        <div class="container">
+            <aside class="sidebar">
+
+                <h3>Menu</h3>
+                <input type="text"
+                id="search"
+                placeholder="Search">
+
+                <h5>TASKS</h5>
+                <button class="active" id="allBtn">
+        Sticky Wall
+        <span id="allCount">0</span>
+    </button>
+
+    <button id="pendingBtn">
+        Pending
+        <span id="pendingCount">0</span>
+    </button>
+
+    <button id="completedBtn">
+        Completed
+        <span id="completedCount">0</span>
+    </button>
+
+    <h5>LISTS</h5>
+
+    <p>Personal</p>
+    <p>Work</p>
+    <p>List 1</p>
+    <p>+ Add New List</p>
+
+    <h5>TAGS</h5>
+
+    
+    <button id="Tag1Btn">
+        Tag 1
+        <span id="Tag1Count"></span>
+    </button>
+     <button id="Tag1Btn">
+        Tag 2
+        <span id="Tag2Count"></span>
+    </button>
+   
+    <button id="AddTagBtn">
+        + Add Tag
+        <span id="AddTagCount"></span>
+    </button>
+
+    <p>Settings</p>
+    <p>Sign out</p> 
+
+            </aside>
+            <main class="content">
+               
+
+    <h1>Sticky Wall</h1>
+
+    <p id="message"></p>
+
+    <form id="addForm">
+
+        <input type="text"
+               id="todoInput"
+               placeholder="Enter a todo">
+
+        <button type="submit">Add</button>
+
+    </form>
+
+    <div class="notes" id="notes">
+
+        <div class="note yellow">
+
+            <h3>Memorize a poem</h3>
+
+            <p>User 13</p>
+
+            <p>Completed</p>
+
+            <div class="note-buttons">
+
+                <button>Undo</button>
+
+                <button>Delete</button>
+
+            </div>
+
+        </div>
+
+        <div class="note blue">
+
+            <h3>My first task</h3>
+
+            <p>User 5</p>
+
+            <p>Pending</p>
+
+            <div class="note-buttons">
+
+                <button>Done</button>
+
+                <button>Delete</button>
+
+            </div>
+
+        </div>
+
+       
+
+    </div>
+     <button class="plus" id="plusBtn">
+            +
+        </button>
+
+
+
+            </main>
+        </div>
+        <script src="assets/script.js"></script>
+    </body>
+
+</html>
