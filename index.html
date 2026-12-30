@@ -42,9 +42,18 @@
 
             <h5>Tags</h5>
 
-            <p>Tag 1</p>
-            <p>Tag 2</p>
-            <p>+ Add Tag</p>
+             <button id="Tag1Btn">
+                Tag 1
+                <span id="tag1Count"></span>
+            </button>
+            <button id="Tag2Btn">
+                Tag 2
+                <span id="Tag2Count"></span>
+            </button>
+            <button id="+AddTagBtn">
+                + Add Tag
+                <span id="+AddTagCount"></span>
+            </button>
 
             <p>Settings</p>
             <p>Sign out</p>
@@ -57,14 +66,7 @@
 
             <p id="message"></p>
 
-            <form id="addForm">
-
-                <input type="text" id="todoInput"
-                placeholder="Enter a todo">
-
-                <button type="submit">Add</button>
-
-            </form>
+           
 
             <div class="notes" id="notes">
 
@@ -96,12 +98,7 @@
 
                 </div>
 
-                <button class="plus" id="plusBtn">
-                    +
-                </button>
-
-            </div>
-
+                <div class="notes" id="notes"></div>
         </main>
 
     </div>

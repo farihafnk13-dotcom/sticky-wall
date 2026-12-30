@@ -25,11 +25,14 @@ body {
 .notes {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
+     grid-auto-rows: 180px;
     gap: 15px;
 }
 .note {
     padding: 15px;
+    box-sizing: border-box;
     border-radius: 5px;
+     height: 180px;
 }
 
 .yellow {
@@ -54,9 +57,53 @@ body {
 
 .plus {
     background-color: #ececec;
+    aspect-ratio: 1 / 1;
+  height: 180px;
+    width:100%;
+
+    box-sizing: border-box;
+    border-radius: 5px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow:hidden;
+}
+
+.plus button {
     border: none;
-    font-size: 40px;
+    background: none;
+    font-size: 50px;
     cursor: pointer;
+}
+
+.plus form {
+    padding: 15px;
+}
+
+.plus input {
+    width: 80%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.plus form button {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+
+    .notes {
+         display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+}
+
+    .plus {
+        grid-column: 1;
+    }
+
 }
 @media screen and (max-width: 600px) {
 
